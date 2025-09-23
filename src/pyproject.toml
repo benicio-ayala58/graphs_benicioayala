@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "graphs_benicioayalalib"
+name = "graphs_benicioayala"
 version = "0.0.1"
 authors = [
   { name="Benicio Ayala", email="rayala7@msudenver.edu" },
